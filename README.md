@@ -6,7 +6,7 @@
 
 - **Предметна область:** №2 — Movie Explorer (каталог фільмів, жанри, пошук, деталі, watchlist та власні оцінки).
 - **API:** [TMDB](https://developer.themoviedb.org/) (The Movie Database).
-- **Deployed version:** _посилання на Vercel — додати після деплою_ <!-- TODO: https://movie-explorer-xxxx.vercel.app -->
+- **Deployed version:** [посилання на Vercel <!-- TODO: https://movie-explorer-xxxx.vercel.app -->](https://movie-explorer-eight-lake.vercel.app)
 
 ## Стек
 
